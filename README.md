@@ -107,7 +107,8 @@ Vous pouvez ajouter un nouveau customer via l’interface :
 
 Après ajout, vous pouvez voir que le customer est bien enregistré :
 
-<img src="images/img_7.png">
+<img width="1632" height="964" alt="Tableau de clients avec ligne mise en évidence" src="https://github.com/user-attachments/assets/1a7265a7-a52f-446e-8309-392fc16d8972" />
+
 
 ---
 
@@ -117,7 +118,8 @@ Voici quelques captures d’écran supplémentaires pour illustrer le fonctionne
 
 <img src="images/img_6.png">
 
-<img src="images/img_7.png">
+<img width="1632" height="964" alt="Tableau de clients avec ligne mise en évidence" src="https://github.com/user-attachments/assets/d946efa6-18c7-4812-b9f6-d2682f7ed06b" />
+
 
 <img src="images/img_8.png">
 

@@ -49,7 +49,8 @@ Puis ouvrez votre navigateur à l’adresse : `http://localhost:4200/`
 
 <img src="images/img_2.png">
 
----
+---<img width="1632" height="964" alt="Tableau clients Bootstrap avec actions de suppression" src="https://github.com/user-attachments/assets/0b7b5249-47a3-48e3-9ac4-51d769b18c67" />
+
 
 ## Utilisation de Bootstrap dans Angular
 

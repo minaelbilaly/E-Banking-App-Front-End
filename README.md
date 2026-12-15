@@ -81,7 +81,7 @@ Ajoutez les lignes suivantes pour inclure Bootstrap :
 ## Premier test avec Bootstrap
 
 Après avoir configuré Bootstrap, vous pouvez effectuer un premier test pour vérifier que le style et les composants fonctionnent correctement.
-<img width="1632" height="964" alt="Interface d’administration des clients" src="https://github.com/user-attachments/assets/28772236-5618-4d58-a08a-688b8221a375" />
+
 
 
 ### Aperçu du premier test
@@ -94,7 +94,8 @@ Après avoir configuré Bootstrap, vous pouvez effectuer un premier test pour v�
 
 Maintenant, nous allons tester l’intégration avec le backend pour gérer les customers.
 
-<img src="images/img_5.png">
+<img width="1632" height="964" alt="Interface d’administration des clients" src="https://github.com/user-attachments/assets/3abe75cc-3cc9-4f90-9ca5-1abfb70d83bb" />
+
 
 ### Ajouter un customer
 

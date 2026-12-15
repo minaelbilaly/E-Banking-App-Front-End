@@ -121,7 +121,8 @@ Voici quelques captures d’écran supplémentaires pour illustrer le fonctionne
 <img width="1632" height="964" alt="Tableau de clients avec ligne mise en évidence" src="https://github.com/user-attachments/assets/d946efa6-18c7-4812-b9f6-d2682f7ed06b" />
 
 
-<img src="images/img_8.png">
+<img width="2170" height="725" alt="Visionneuse JSON minimaliste" src="https://github.com/user-attachments/assets/79ce5214-a603-4773-9e8f-20daf61f7b3a" />
+
 
 ---
 
@@ -135,5 +136,5 @@ Cette application Angular permet de :
 * Interagir avec un backend pour gérer des données (exemple : Customers).
 
 
-## Rédigé par : Nadya EL ABBASSI 
+## Rédigé par : Mina ELBILALY
 

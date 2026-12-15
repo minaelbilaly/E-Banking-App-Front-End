@@ -81,7 +81,8 @@ Ajoutez les lignes suivantes pour inclure Bootstrap :
 ## Premier test avec Bootstrap
 
 Après avoir configuré Bootstrap, vous pouvez effectuer un premier test pour vérifier que le style et les composants fonctionnent correctement.
-<img width="1632" height="964" alt="Tableau clients Bootstrap avec actions de suppression" src="https://github.com/user-attachments/assets/982910b2-47fd-40aa-b7b7-5cd76f3a7510" />
+<img width="1632" height="964" alt="Interface d’administration des clients" src="https://github.com/user-attachments/assets/28772236-5618-4d58-a08a-688b8221a375" />
+
 
 ### Aperçu du premier test
 

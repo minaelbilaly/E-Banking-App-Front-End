@@ -49,7 +49,7 @@ Puis ouvrez votre navigateur à l’adresse : `http://localhost:4200/`
 
 <img src="images/img_2.png">
 
----<img width="1632" height="964" alt="Tableau clients Bootstrap avec actions de suppression" src="https://github.com/user-attachments/assets/0b7b5249-47a3-48e3-9ac4-51d769b18c67" />
+---
 
 
 ## Utilisation de Bootstrap dans Angular
@@ -81,6 +81,7 @@ Ajoutez les lignes suivantes pour inclure Bootstrap :
 ## Premier test avec Bootstrap
 
 Après avoir configuré Bootstrap, vous pouvez effectuer un premier test pour vérifier que le style et les composants fonctionnent correctement.
+<img width="1632" height="964" alt="Tableau clients Bootstrap avec actions de suppression" src="https://github.com/user-attachments/assets/982910b2-47fd-40aa-b7b7-5cd76f3a7510" />
 
 ### Aperçu du premier test
 
